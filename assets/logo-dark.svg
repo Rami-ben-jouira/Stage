@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="40" viewBox="0 0 190 40">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E3A8A"/>
+      <stop offset="0.6" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="36" height="36" rx="10" fill="url(#g)"/>
+  <rect x="10" y="22" width="5" height="9" rx="1.5" fill="#fff"/>
+  <rect x="17.5" y="15" width="5" height="16" rx="1.5" fill="#fff"/>
+  <rect x="25" y="9" width="5" height="22" rx="1.5" fill="#fff" opacity="0.85"/>
+  <text x="48" y="27" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="800" fill="#E8EDF5">Smart<tspan fill="#60A5FA">BI</tspan></text>
+</svg>

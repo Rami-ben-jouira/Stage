@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+database/*.accdb
+database/*.laccdb
+database/*.sqlite
+reports/*.pdf
+reports/*.xlsx
+.streamlit/secrets.toml
+logs/
+data/settings.json
+data/settings.tmp

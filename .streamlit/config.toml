@@ -1,0 +1,47 @@
+[theme]
+primaryColor = "#2563EB"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap, sans-serif"
+headingFontWeights = [800, 700, 700, 600, 600, 600]
+baseRadius = "0.7rem"
+showWidgetBorder = true
+showSidebarBorder = true
+
+[theme.light]
+backgroundColor = "#F5F7FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+linkColor = "#2563EB"
+borderColor = "#E2E8F0"
+
+[theme.light.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F7FB"
+
+[theme.dark]
+primaryColor = "#3B82F6"
+backgroundColor = "#0F1522"
+secondaryBackgroundColor = "#182030"
+textColor = "#E8EDF5"
+linkColor = "#60A5FA"
+borderColor = "#2B3548"
+
+[theme.dark.sidebar]
+backgroundColor = "#141B29"
+secondaryBackgroundColor = "#0F1522"
+
+[client]
+toolbarMode = "viewer"
+showErrorDetails = "none"
+
+[server]
+maxUploadSize = 200
+headless = true
+runOnSave = false
+fileWatcherType = "none"
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+[runner]
+fastReruns = true

@@ -1,0 +1,14 @@
+# SmartBI production dependencies (tested versions)
+streamlit==1.68.0
+pandas==2.3.3
+numpy==2.4.0
+openpyxl==3.1.5
+plotly==7.2.0
+groq==1.0.0
+reportlab==5.1.3
+python-dotenv==1.2.1
+pyodbc==5.5.0 ; sys_platform == "win32"
+pywin32==312 ; sys_platform == "win32"
+arabic-reshaper==3.1.0
+python-bidi==0.6.12
+keyring==25.7.0
